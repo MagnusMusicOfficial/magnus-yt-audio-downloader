@@ -1,6 +1,5 @@
 # Magnus YT Audio Downloader
 
-**For when a lesson of high courtesy must be taught.**
 
 Grab that live set before the internet goes down, or before you get lost in a desert. It's free, from me to you. If you enjoy it, share it with your friends and help spread the music.
 
